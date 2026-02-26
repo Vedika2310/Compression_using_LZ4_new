@@ -1,0 +1,2 @@
+../Core/Src/delta.c:11:6:delta_encode	32	static
+../Core/Src/delta.c:21:6:delta_decode	32	static

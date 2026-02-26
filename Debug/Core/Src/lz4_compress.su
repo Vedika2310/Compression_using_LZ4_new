@@ -1,0 +1,2 @@
+../Core/Src/lz4_compress.c:11:5:lz4_compress_data	24	static
+../Core/Src/lz4_compress.c:16:5:lz4_decompress_data	24	static
